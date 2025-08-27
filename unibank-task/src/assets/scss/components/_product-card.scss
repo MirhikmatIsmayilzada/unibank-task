@@ -1,0 +1,64 @@
+.product-card {
+  color: #fff;
+  padding: 50px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  display: flex;
+  width: 100%;
+  .ucard-images {
+    .image-box {
+      width: 315px;
+    }
+  }
+  .ucard-content {
+    padding-left: 50px;
+    display: flex;
+    flex-direction: column;
+    width: 67%;
+    .title-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      .ucard-title {
+        font-size: 24px;
+      }
+      .more-btn {
+        padding: 12px 30px;
+        background: #ff6400;
+        border-radius: 30px;
+        a {
+          color: #fff;
+          font-weight: 500;
+          span {
+            padding-right: 15px;
+          }
+          i {
+          }
+        }
+      }
+    }
+    .content {
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+    .companies {
+      display: flex;
+      justify-content: space-between;
+
+      .company {
+        display: flex;
+        align-items: center;
+        width: 180px;
+        i {
+            color: #ff6400;
+            font-size: 34px;
+        }
+        span {
+            font-weight: 700;
+            padding-left: 10px;
+        }
+      }
+    }
+  }
+}
